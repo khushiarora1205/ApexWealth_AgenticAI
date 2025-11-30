@@ -1,0 +1,19 @@
+# Ignore virtual environments (Add the version with the dot!)
+venv/
+.venv/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore environment/secret files (This keeps your API keys safe)
+.env
+
+# Ignore IDE/editor specific files
+.vscode/
+.idea/
+
+# Ignore macOS system files
+.DS_Store
